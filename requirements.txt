@@ -1,6 +1,6 @@
 # API y Cliente
 anthropic==0.39.0
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Framework Web
 fastapi==0.115.0
